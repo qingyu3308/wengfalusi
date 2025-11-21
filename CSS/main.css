@@ -1,0 +1,317 @@
+.header {
+    height: 300px;
+    display: flex;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image: url(../uplosds/翁法罗斯.jpg);
+    transition: transform 0.3s ease;
+}
+.header-link {
+            display: block;
+            width: 100%;
+            height: 100%;
+            text-decoration: none;
+            font-size: 0;
+        }
+.header:hover {
+            transform: scale(1.05);
+        }
+.box1 {
+    display: flex;
+    flex-wrap:wrap ;
+    flex-direction: row;     
+    gap: 50px 100px; 
+    background-image: url(../uplosds/611c82c7828b9b8aaa5169bb6a61f8b0.jpeg);
+    background-size: cover;
+    padding: 100px 120px;
+    border: none;
+    justify-content: center;
+    align-items: center
+}
+.box1 div {
+    width: 126px;
+    height: 224px;
+    /* background-color: pink; */
+    justify-content: space-between;
+    /* margin-left: 30px;
+    margin-right: 30px; */
+    margin-top: 50px;
+    transition: transform 0.5s ease;
+}
+.box1 div img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block;
+    animation: fadeIn 0.5s ease;
+}
+.box1 div img:hover {
+            transform: scale(1.05);
+            transition: transform 0.5s ease;
+            filter: brightness(0.7) contrast(1.1);
+        }
+.box1 div a {
+    color:#81640ea1;
+    font-size: larger;
+    font-weight: 650;
+    margin-left: 20px;
+    text-underline-offset: 5px;
+    text-decoration-thickness: 4px;
+}
+.box1 div a:hover {
+    filter: brightness(0.7) contrast(1.1);
+}
+
+.content-section {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0.9);
+            width: 500px;
+            height: 400px;
+            border-radius: 15px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+            z-index: 1000;
+            display: flex;
+            flex-direction: column;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            overflow: hidden;
+        }
+.content-section .content-wrapper {
+            height: 100%;
+            overflow-y: auto;
+            overflow-x: hidden;
+            padding: 25px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 10px;
+            position: relative;
+            z-index: 2000;
+        }
+ #content1:target,
+ #content2:target,
+ #content3:target,
+ #content4:target,
+ #content5:target,
+ #content6:target,
+ #content7:target,
+ #content8:target,
+ #content9:target,
+ #content10:target,
+ #content11:target,
+ #content12:target,
+ #content13:target,
+ #content14:target {
+            
+     flex-direction: column;
+     opacity: 1;
+    visibility: visible;
+    transform: translate(-50%, -50%) scale(1);
+        }
+ .content-section h2 {
+    color: #81640ea1;
+    margin-bottom: 15px;
+     border-bottom: 2px solid #81640ea1;
+     padding-bottom: 10px;
+     font-size: 1.8rem;
+     text-align: center;
+     }
+ .content-section p {
+     line-height: 1.6;
+     margin-bottom: 15px;
+     font-size: 24px;
+     color: #333;
+     font-family: 楷体;
+     }
+ .back-link {
+    display: inline-block;
+     padding: 8px 20px;
+    background: #81640ea1;
+    color: white;
+     text-decoration: none;
+     border-radius: 5px;
+     font-weight: bold;
+     }
+  .back-link:hover {
+ filter: brightness(0.7)    
+      }
+        #content1:target::before,
+        #content2:target::before,
+        #content3:target::before,
+        #content4:target::before,
+        #content5:target::before,
+        #content6:target::before,
+        #content7:target::before,
+        #content8:target::before,
+        #content9:target::before,
+        #content10:target::before,
+        #content11:target::before,
+        #content12:target::before,
+        #content13:target::before,
+        #content14:target::before {
+            opacity: 1;
+        }
+        .navbar {
+            background: linear-gradient(135deg, #2c3e50, #4a6572);
+            padding: 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: center;
+        }
+        
+        .nav-item {
+            padding: 15px 30px;
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            border-bottom: 3px solid transparent;
+        }
+        
+        .nav-item:hover {
+            background: rgba(255,255,255,0.1);
+            border-bottom: 3px solid #3498db;
+        }
+        .content-area {
+            display: none;
+            
+        }
+        .content-area1 {
+            display: none;
+            background-image: url(../uplosds/逐火的英雄.jpg);
+            background-attachment: fixed;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+        .content-area2 {
+            display: none;
+            background-image: url(../uplosds/负世.png);
+             background-attachment: fixed;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+        
+        @keyframes fadeIn {
+            from { 
+                opacity: 0; 
+                transform: translateY(20px); 
+            }
+            to { 
+                opacity: 1; 
+                transform: translateY(0); 
+            }
+        }
+        #heroes-content {
+            display: block;
+        }
+        #nav-heroes:target ~ #heroes-content,
+        #nav-story:target ~ #story-content,
+        #nav-creators:target ~ #creators-content {
+            display: block;
+        }
+        #nav-heroes:target ~ #story-content,
+    #nav-heroes:target ~ #creators-content,
+    #nav-story:target ~ #heroes-content,
+    #nav-story:target ~ #creators-content,
+    #nav-creators:target ~ #heroes-content,
+    #nav-creators:target ~ #story-content {
+    display: none;
+}
+       
+        #nav-heroes:target ~ .navbar [href="#nav-heroes"],
+        #nav-story:target ~ .navbar [href="#nav-story"],
+        #nav-creators:target ~ .navbar [href="#nav-creators"] {
+            background: rgba(255,255,255,0.1);
+            border-bottom: 3px solid #3498db;
+        }
+        .story-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            animation: fadeIn 0.5s ease;
+        }
+        .story-timeline {
+            margin-top: 30px;
+        }
+        
+        .timeline-item {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 25px;
+            margin: 25px 0;
+            border-left: 4px solid #81640ea1;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+           
+        }
+        
+        .timeline-item h3 {
+            color: #81640ea1;
+            margin-bottom: 10px;
+            font-size: 1.4rem;
+        }
+        
+        .timeline-item p {
+            line-height: 1.6;
+            color: #333;
+            font-size: 20px;
+            font-family: 楷体;
+        }
+        .creators-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        .creators-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+        
+        .creator-card {
+            background: rgba(255, 255, 255, 0.9);
+            width: 200px;
+            height: 300px;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+            animation: fadeIn 0.5s ease;
+        }
+        
+        .creator-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .creator-card h3 {
+            color: #81640ea1;
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+        
+        .creator-card p {
+            color: #666;
+            line-height: 1.6;
+            font-size: large;
+            font-family: 楷体;
+        }
+        .nav-anchor {
+            position: absolute;
+            left: -9999px;
+        }
+    
